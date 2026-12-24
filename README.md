@@ -2,19 +2,29 @@
 
 ## Abstract
 
-Shijiazhuang sits in the core of the North China Plain. It relies heavily on a winter wheat and summer maize rotation. This study evaluates ten years of drought, soil moisture, and vegetation dynamics from 2015 to 2024. We combined ERA5-Land reanalysis, MODIS NDVI, and CHIRPS rainfall in Google Earth Engine. ERA5-Land precipitation agreed closely with CHIRPS ($r = 0.952$, bias $= +1.80\text{ mm}$, RMSE $= 21.39\text{ mm}$). Annual rainfall averaged **631.0 mm**. Annual water deficit averaged **1,302.3 mm**. Winter wheat faced severe water stress (**84.04%** deficit-to-PET ratio). Summer maize experienced much lower stress (**25.43%**). Seasonal Mann-Kendall tests showed no significant trend in climate or soil moisture. In contrast, NDVI increased significantly ($Z = 5.448$, $p < 0.0001$). Comparing extreme years showed 2019 was the driest (**446.87 mm**) and 2021 was the wettest (**860.48 mm**). Between 2019 and 2021, water deficit fell by **39.79%**, while mean NDVI rose by **4.60%**.
+
+
+Shijiazhuang lies in the core of the North China Plain. It relies heavily on a winter wheat and summer maize rotation. This study evaluates ten years of drought, soil moisture, and vegetation dynamics (2015–2024). Using Google Earth Engine, we combined ERA5-Land reanalysis, MODIS NDVI, and CHIRPS rainfall. ERA5-Land precipitation agreed closely with CHIRPS ($r = 0.952$, bias $= +1.80\text{ mm}$, RMSE $= 21.39\text{ mm}$). Across the decade, annual rainfall averaged **631.0 mm**, while annual water deficit averaged **1,302.3 mm**. Winter wheat faced severe water stress (**84.04%** deficit-to-PET ratio). By contrast, summer maize experienced much milder stress (**25.43%**). Seasonal Mann-Kendall tests showed no significant trend in climate or soil moisture. However, NDVI increased significantly ($Z = 5.448$, $p < 0.0001$). Extreme-year comparison identified 2019 as the driest year (**446.87 mm**) and 2021 as the wettest (**860.48 mm**). Between 2019 and 2021, water deficit fell by **39.79%**, whereas mean NDVI rose by **4.60%**.
 
 ---
 
 ## 1. Introduction
 
+
+
 The North China Plain is one of China's main grain baskets. Winter wheat and summer maize dominate its cropping system. Together, they support national food security under tight water limits. However, rising evaporative demand and erratic rainfall threaten yields.
 
-Previous studies show that climate extremes affect wheat and maize differently. Mean climate shifts often drive long-term vegetation changes in this region. Irrigation and cultivar upgrades also buffer some dry spells. Still, groundwater depletion makes rain-deficit tracking essential.
+Previous studies show that climate extremes affect wheat and maize differently (Li & Lei, 2022). Mean climate shifts often drive long-term vegetation changes in this region. Irrigation and cultivar upgrades also buffer some dry spells. Still, groundwater depletion makes rain-deficit tracking essential.
 
-Multi-sensor earth observation helps bridge station gaps. Reanalysis products like ERA5-Land provide consistent water-balance variables. Satellite rainfall datasets such as CHIRPS offer independent validation. Meanwhile, MODIS NDVI tracks canopy greenness across crop cycles.
+Multi-sensor earth observation helps bridge station gaps. Reanalysis products like ERA5-Land provide consistent water-balance variables (C3S, 2019). Satellite rainfall datasets such as CHIRPS offer independent validation (Funk et al., 2015). Meanwhile, MODIS NDVI tracks canopy greenness across crop cycles (Didan, 2021). Topographic and land-cover layers also anchor regional context (Farr et al., 2007; Zanaga et al., 2022).
 
-This study focuses on Shijiazhuang Prefecture in Hebei Province from 2015 to 2024. Our goals are threefold. First, we validate ERA5-Land rainfall against CHIRPS. Second, we quantify seasonal and annual water deficits across crop stages. Third, we test long-term trends and map spatial contrasts between extreme dry and wet years.
+This study focuses on Shijiazhuang Prefecture in Hebei Province from 2015 to 2024.
+
+### Research Objectives
+
+- ** 1 — Rainfall Validation:** Validate ERA5-Land precipitation against independent CHIRPS rainfall estimates across 120 monthly steps.
+- ** 2 — Water-Balance & Crop Stress Assessment:** Quantify annual and seasonal water deficits, aridity, and soil moisture across winter wheat, summer maize, and transition periods.
+- ** 3 — Trend, Coupling & Extreme-Year Contrast:** Test long-term Mann-Kendall trends, evaluate crop-specific climate–NDVI relationships, and map spatial contrasts between the driest (2019) and wettest (2021) years.
 
 ---
 
@@ -131,13 +141,19 @@ Severe aridity ($\text{AI} < 0.15$) appeared mostly in winter, spring, and early
 
 ## 4. Discussion
 
-High agreement between ERA5-Land and CHIRPS ($r = 0.952$) supports using reanalysis rainfall for regional drought tracking. Still, ERA5-Land's **~11 km** grid smooths local convective storms and mountain gradients.
+## 4. Discussion
 
-The seasonal greening trend in NDVI ($Z = 5.448$) aligns with reports of sustained vegetation recovery in northern China. However, flat soil-moisture trends show that greening does not guarantee natural water replenishment.
+High agreement between ERA5-Land and CHIRPS ($r = 0.952$, bias $= +1.80\text{ mm}$, RMSE $= 21.39\text{ mm}$) supports using reanalysis rainfall for regional drought monitoring in Shijiazhuang (Funk et al., 2015). Still, ERA5-Land's **~11 km** grid smooths local convective storms and western mountain gradients (C3S, 2019; Farr et al., 2007).
 
-Seasonal regression reversals highlight crop-specific physiology. In winter wheat, warmer spring-to-summer progression raises both PET/deficit and canopy growth together. In summer maize, higher water deficits directly suppress NDVI, whereas higher soil moisture supports it.
+Annual water balance confirms a persistent moisture gap. Mean annual deficit (**1,302.3 mm**) was more than double mean annual rainfall (**631.0 mm**). Dry years like 2019 (**446.87 mm**) pushed deficit up to **1,656.32 mm**, while wet years like 2021 (**860.48 mm**) cut it to **997.33 mm**.
 
-Note two caveats. First, `FAO/GAUL/2015/level2` is deprecated, so future pipelines should migrate to newer boundaries. Second, this analysis uses zonal means without yield records or groundwater pumping data.
+Crop-stage stress is highly uneven. Winter wheat carried an **84.04%** deficit-to-PET ratio across 80 months. Summer maize carried only **25.43%** across 30 months. June transition months also faced high stress (**82.70%**).
+
+The seasonal upward trend in NDVI ($Z = 5.448$, $p < 0.0001$) points to sustained greening in northern China (Didan, 2021). However, neither original nor seasonal Mann-Kendall tests found a trend in layer-1 soil moisture ($p = 0.4834$ and $0.6985$). Canopy greening therefore does not guarantee natural soil-water recovery.
+
+Seasonal regressions also reversed direction. Across all 120 months, deficit and NDVI showed almost no linear link ($r = 0.005$, $p = 0.9569$). In winter wheat ($n = 80$), warmer spring-to-summer progression lifted both deficit and NDVI together ($r = 0.722$), while soil moisture correlated negatively with NDVI ($r = -0.329$). In summer maize ($n = 30$), higher deficit suppressed NDVI ($r = -0.623$), while higher soil moisture supported it ($r = 0.615$) (Li & Lei, 2022).
+
+Two caveats apply. First, `FAO/GAUL/2015/level2` is deprecated, so future runs should migrate to `FAO/GAUL/2025/level2` (FAO, 2015). Second, zonal means omit farm-level irrigation, groundwater pumping, and yield records.
 
 ---
 
@@ -149,10 +165,12 @@ Over 2015–2024, Shijiazhuang experienced persistent annual water deficits (**1
 
 ## References
 
+## References
+
 - Copernicus Climate Change Service (C3S). (2019). *ERA5-Land monthly averaged data from 1950 to present*. ECMWF. https://cds.climate.copernicus.eu/
-- Didan, K. (2021). *MODIS/Terra Vegetation Indices 16-Day L3 Global 250m SIN Grid V061 (MOD13Q1)*. NASA LP DAAC. https://developers.google.com/earth-engine/datasets/catalog
-- Funk, C., Peterson, P., Landsfeld, M., et al. (2015). The climate hazards infrared precipitation with stations—a new environmental record for monitoring extremes. *Scientific Data*, 2, 150066. https://developers.google.com/earth-engine/datasets/catalog
-- Food and Agriculture Organization of the United Nations (FAO). (2015). *Global Administrative Unit Layers (GAUL)*. https://developers.google.com/earth-engine/datasets/catalog/FAO_GAUL_2015_level0
-- Li, J., & Lei, H. (2022). Impacts of climate change on winter wheat and summer maize dual-cropping system in the North China Plain. *Environmental Research Communications*, 4, 075014. https://www.scilit.com/publications/671f454fe468df4d4875cfaf5b9382bb
-- Integrated drought monitoring and analysis framework reference (CHIRPS, ERA5-Land, and MODIS integration). https://pmc.ncbi.nlm.nih.gov/articles/PMC13098985/
-- Enhancing soil moisture prediction in drought-prone agricultural regions (ERA5-Land and MODIS workflow). *Remote Sensing*, 17(2), 181. https://www.mdpi.com/2072-4292/17/2/181
+- Didan, K. (2021). *MODIS/Terra Vegetation Indices 16-Day L3 Global 250m SIN Grid V061 (MOD13Q1)*. NASA LP DAAC. https://lpdaac.usgs.gov/products/mod13q1v061/
+- Farr, T. G., Rosen, P. A., Caro, E., Crippen, R., Duren, R., Hensley, S., Kobrick, M., Paller, M., Rodriguez, E., Roth, L., Seal, D., Shaffer, S., Shimada, J., Umland, J., Werner, M., Oskin, M., Burbank, D., & Alsdorf, D. (2007). The Shuttle Radar Topography Mission. *Reviews of Geophysics*, 45(2), RG2004. https://doi.org/10.1029/2005RG000183
+- Food and Agriculture Organization of the United Nations (FAO). (2015). *Global Administrative Unit Layers (GAUL)*. https://developers.google.com/earth-engine/datasets/catalog/FAO_GAUL_2015_level2
+- Funk, C., Peterson, P., Landsfeld, M., Pedreros, D., Verdin, J., Shukla, S., Husak, G., Rowland, J., Harrison, L., Hoell, A., & Michaelsen, J. (2015). The climate hazards infrared precipitation with stations—a new environmental record for monitoring extremes. *Scientific Data*, 2, 150066. https://doi.org/10.1038/sdata.2015.66
+- Li, J., & Lei, H. (2022). Impacts of climate change on winter wheat and summer maize dual-cropping system in the North China Plain. *Environmental Research Communications*, 4(7), 075014. https://doi.org/10.1088/2515-7620/ac7b78
+- Zanaga, D., Van De Kerchove, R., Daems, D., De Keersmaecker, W., Brockmann, C., Kirches, G., Wevers, J., Cartus, O., Santoro, M., Fritz, S., et al. (2022). *ESA WorldCover 10 m 2021 v200*. Zenodo. https://doi.org/10.5281/zenodo.7254221
