@@ -33,7 +33,7 @@ Shijiazhuang spans elevation from **0 m** in the east to **2,000 m** in the west
 | 4 | SRTM DEM | `USGS/SRTMGL1_003` | ~30 m (clipped to ROI) | Static elevation product | Topographic context map |
 | 5 | ESA WorldCover | `ESA/WorldCover/v200` | 10 m (clipped to ROI) | Epoch map (`.first()`) | Land cover context map |
 
-![Figure 1: Study area context, DEM, and land cover](figures/fig1_study_area_dem_lulc.png)
+![Figure 1: Study area context, DEM, and land cover](fig1_study_area_dem_lulc.png)
 *Figure 1. Shijiazhuang study area in (a) China and (b) Hebei Province, (c) SRTM elevation, and (d) ESA WorldCover land cover.*
 
 ### 2.2 Processing, Validation, and Crop Seasons
@@ -69,10 +69,10 @@ ERA5-Land rainfall matched CHIRPS closely ($r = 0.952$). Mean bias was **+1.80 m
 | 2023 | 13.394 | 616.01 | 1965.20 | 1349.19 | 0.297 | 0.239 | 0.434 |
 | 2024 | 13.815 | 581.53 | 1915.72 | 1334.20 | 0.305 | 0.252 | 0.459 |
 
-![Figure 2: Multivariable monthly time series (2015–2024)](figures/fig2_multivariable_timeseries_2015_2024.png)
+![Figure 2: Multivariable monthly time series (2015–2024)](fig2_multivariable_timeseries_2015_2024.png)
 *Figure 2. Monthly precipitation, PET, layer-1 soil moisture, and MODIS NDVI from 2015 to 2024, with 2019 and 2021 shaded.*
 
-![Figure 4: Annual precipitation, water deficit, and anomalies](figures/fig4_annual_water_balance_anomaly.png)
+![Figure 4: Annual precipitation, water deficit, and anomalies](fig4_annual_water_balance_anomaly.png)
 *Figure 4. Annual precipitation and water deficit totals (a) and anomalies relative to the 2015–2024 mean (b).*
 
 ### 3.2 Crop-Stage Water Balance and Climatology
@@ -85,7 +85,7 @@ Crop seasons showed sharp contrasts in moisture supply (Table 3, Figure 3). Wint
 | Summer Maize | 30 | 4052.22 | 5433.77 | 1381.55 | 24.017 | 0.771 | 0.291 | 0.642 | 25.43 |
 | Winter Wheat / Summer Maize | 10 | 510.86 | 2952.63 | 2441.77 | 25.987 | 0.178 | 0.182 | 0.485 | 82.70 |
 
-![Figure 3: Seasonal climatology and crop calendar](figures/fig3_seasonal_climatology_crop_calendar.png)
+![Figure 3: Seasonal climatology and crop calendar](fig3_seasonal_climatology_crop_calendar.png)
 *Figure 3. Monthly water balance with crop bands (a) and temperature versus layer-1 soil moisture climatology (b).*
 
 ### 3.3 Trends, Correlations, and Regressions
@@ -114,17 +114,17 @@ Overall, temperature correlated strongly with NDVI ($r = 0.906$) and PET ($r = 0
 
 Season-wise regressions flipped direction. For winter wheat ($n = 80$), deficit correlated positively with NDVI ($r = 0.722$, $p < 0.0001$), while soil moisture correlated negatively with NDVI ($r = -0.329$, $p = 0.0029$). For summer maize ($n = 30$), deficit correlated negatively with NDVI ($r = -0.623$, $p = 0.0002$), while soil moisture correlated positively ($r = 0.615$, $p = 0.0003$).
 
-![Figure 5: Pearson correlation matrix and OLS regressions](figures/fig5_correlation_heatmap_regression.png)
+![Figure 5: Pearson correlation matrix and OLS regressions](fig5_correlation_heatmap_regression.png)
 *Figure 5. Pearson correlation heatmap (a) and OLS regressions for key climate, soil moisture, and NDVI pairs (b–e).*
 
 ### 3.4 Monthly Drought Grid and Spatial Contrast (2019 vs. 2021)
 
 Severe aridity ($\text{AI} < 0.15$) appeared mostly in winter, spring, and early summer (Figure 6). Comparing 2021 against 2019 showed **+413.61 mm** (+92.56%) more rainfall. Water deficit dropped by **659.00 mm** (-39.79%). Soil moisture rose by **0.070 m³/m³** (+34.48%), and mean NDVI rose by **0.019** (+4.60%). Spatial maps confirmed broad deficit relief and widespread greening across the plain (Figure 7).
 
-![Figure 6: Monthly water deficit grid and anomalies](figures/fig6_monthly_drought_deficit_heatmap.png)
+![Figure 6: Monthly water deficit grid and anomalies](fig6_monthly_drought_deficit_heatmap.png)
 *Figure 6. Monthly water deficit grid (a), climatology anomalies (b), annual sums, and mean aridity index (2015–2024).*
 
-![Figure 7: Spatial contrast of 2019 vs. 2021](figures/fig7_spatial_deficit_ndvi_2019_2021.png)
+![Figure 7: Spatial contrast of 2019 vs. 2021](fig7_spatial_deficit_ndvi_2019_2021.png)
 *Figure 7. Spatial contrast of annual water deficit (~11 km) and mean NDVI (250 m) between 2019 and 2021.*
 
 ---
@@ -149,10 +149,10 @@ Over 2015–2024, Shijiazhuang experienced persistent annual water deficits (**1
 
 ## References
 
-- Copernicus Climate Change Service (C3S). (2019). *ERA5-Land monthly averaged data from 1950 to present*. ECMWF. [https://cds.climate.copernicus.eu/](https://cds.climate.copernicus.eu/)
-- Didan, K. (2021). *MODIS/Terra Vegetation Indices 16-Day L3 Global 250m SIN Grid V061 (MOD13Q1)*. NASA LP DAAC. [https://developers.google.com/earth-engine/datasets/catalog](https://developers.google.com/earth-engine/datasets/catalog)
-- Funk, C., Peterson, P., Landsfeld, M., et al. (2015). The climate hazards infrared precipitation with stations—a new environmental record for monitoring extremes. *Scientific Data*, 2, 150066. [https://developers.google.com/earth-engine/datasets/catalog](https://developers.google.com/earth-engine/datasets/catalog)
-- Food and Agriculture Organization of the United Nations (FAO). (2015). *Global Administrative Unit Layers (GAUL)*. [https://developers.google.com/earth-engine/datasets/catalog/FAO_GAUL_2015_level0](https://developers.google.com/earth-engine/datasets/catalog/FAO_GAUL_2015_level0)
-- Li, J., & Lei, H. (2022). Impacts of climate change on winter wheat and summer maize dual-cropping system in the North China Plain. *Environmental Research Communications*, 4, 075014. [https://www.scilit.com/publications/671f454fe468df4d4875cfaf5b9382bb](https://www.scilit.com/publications/671f454fe468df4d4875cfaf5b9382bb)
-- Integrated drought monitoring and analysis framework reference (CHIRPS, ERA5-Land, and MODIS integration). [https://pmc.ncbi.nlm.nih.gov/articles/PMC13098985/](https://pmc.ncbi.nlm.nih.gov/articles/PMC13098985/)
-- Enhancing soil moisture prediction in drought-prone agricultural regions (ERA5-Land and MODIS workflow). *Remote Sensing*, 17(2), 181. [https://www.mdpi.com/2072-4292/17/2/181](https://www.mdpi.com/2072-4292/17/2/181)
+- Copernicus Climate Change Service (C3S). (2019). *ERA5-Land monthly averaged data from 1950 to present*. ECMWF. https://cds.climate.copernicus.eu/
+- Didan, K. (2021). *MODIS/Terra Vegetation Indices 16-Day L3 Global 250m SIN Grid V061 (MOD13Q1)*. NASA LP DAAC. https://developers.google.com/earth-engine/datasets/catalog
+- Funk, C., Peterson, P., Landsfeld, M., et al. (2015). The climate hazards infrared precipitation with stations—a new environmental record for monitoring extremes. *Scientific Data*, 2, 150066. https://developers.google.com/earth-engine/datasets/catalog
+- Food and Agriculture Organization of the United Nations (FAO). (2015). *Global Administrative Unit Layers (GAUL)*. https://developers.google.com/earth-engine/datasets/catalog/FAO_GAUL_2015_level0
+- Li, J., & Lei, H. (2022). Impacts of climate change on winter wheat and summer maize dual-cropping system in the North China Plain. *Environmental Research Communications*, 4, 075014. https://www.scilit.com/publications/671f454fe468df4d4875cfaf5b9382bb
+- Integrated drought monitoring and analysis framework reference (CHIRPS, ERA5-Land, and MODIS integration). https://pmc.ncbi.nlm.nih.gov/articles/PMC13098985/
+- Enhancing soil moisture prediction in drought-prone agricultural regions (ERA5-Land and MODIS workflow). *Remote Sensing*, 17(2), 181. https://www.mdpi.com/2072-4292/17/2/181
