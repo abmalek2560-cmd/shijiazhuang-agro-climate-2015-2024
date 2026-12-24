@@ -80,6 +80,17 @@ ERA5-Land rainfall matched CHIRPS closely ($r = 0.952$). Mean bias was **+1.80 m
 | 2023 | 13.394 | 616.01 | 1965.20 | 1349.19 | 0.297 | 0.239 | 0.434 |
 | 2024 | 13.815 | 581.53 | 1915.72 | 1334.20 | 0.305 | 0.252 | 0.459 |
 
+**Table 2B. Extreme-Year Comparison (2019 vs. 2021)**
+
+| Metric | 2019 (Driest) | 2021 (Wettest) | Diff (2021 - 2019) | % Change vs. 2019 |
+| :--- | :---: | :---: | :---: | :---: |
+| `temp_c_mean` (°C) | 13.490 | 13.123 | -0.367 | -2.72% |
+| `precip_mm_sum` (mm) | 446.872 | 860.481 | +413.609 | +92.56% |
+| `pet_mm_sum` (mm) | 2103.194 | 1857.808 | -245.386 | -11.67% |
+| `water_deficit_mm_sum` (mm) | 1656.322 | 997.327 | -658.995 | -39.79% |
+| `aridity_index_mean` | 0.192 | 0.508 | +0.316 | +164.58% |
+| `soil_moisture_mean` (m³/m³) | 0.203 | 0.273 | +0.070 | +34.48% |
+| `ndvi_mean` | 0.413 | 0.432 | +0.019 | +4.60% |
 ![Figure 2: Multivariable monthly time series (2015–2024)](fig2_multivariable_timeseries_2015_2024.png)
 *Figure 2. Monthly precipitation, PET, layer-1 soil moisture, and MODIS NDVI from 2015 to 2024, with 2019 and 2021 shaded.*
 
@@ -120,6 +131,30 @@ Original Mann-Kendall tests found no significant trend for any variable ($p > 0.
 | `water_deficit_mm` | 0.264 | -0.521 | 0.717 | 1.000 | -0.790 | 0.005 |
 | `volumetric_soil_water_layer_1` | -0.020 | 0.522 | -0.476 | -0.790 | 1.000 | 0.209 |
 | `ndvi` | 0.906 | 0.741 | 0.611 | 0.005 | 0.209 | 1.000 |
+**Table 4C. Spearman Rank Correlation Matrix (2015–2024)**
+
+| variable | temp_c | precip_mm | pet_mm | water_deficit_mm | volumetric_soil_water_layer_1 | ndvi |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| `temp_c` | 1.000 | 0.755 | 0.818 | 0.283 | -0.050 | 0.883 |
+| `precip_mm` | 0.755 | 1.000 | 0.448 | -0.201 | 0.389 | 0.765 |
+| `pet_mm` | 0.818 | 0.448 | 1.000 | 0.715 | -0.470 | 0.655 |
+| `water_deficit_mm` | 0.283 | -0.201 | 0.715 | 1.000 | -0.780 | 0.080 |
+| `volumetric_soil_water_layer_1` | -0.050 | 0.389 | -0.470 | -0.780 | 1.000 | 0.155 |
+| `ndvi` | 0.883 | 0.765 | 0.655 | 0.080 | 0.155 | 1.000 |
+
+**Table 5. Overall and Crop-Season OLS Regression Summary**
+
+| Scope / Season | Pair (X vs. Y) | n | r | R² | slope | intercept | p |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| Overall | `temp_c` vs. `pet_mm` | 120 | 0.810 | 0.656 | 6.45853 | 75.8727 | 0.0000 |
+| Overall | `water_deficit_mm` vs. `volumetric_soil_water_layer_1` | 120 | -0.790 | 0.624 | -0.00047 | 0.2976 | 0.0000 |
+| Overall | `water_deficit_mm` vs. `ndvi` | 120 | 0.005 | 0.000 | 0.00001 | 0.4271 | 0.9569 |
+| Overall | `volumetric_soil_water_layer_1` vs. `ndvi` | 120 | 0.209 | 0.044 | 0.59930 | 0.2803 | 0.0219 |
+| Winter Wheat | `water_deficit_mm` vs. `ndvi` | 80 | 0.722 | 0.522 | 0.00098 | 0.2283 | 0.0000 |
+| Summer Maize | `water_deficit_mm` vs. `ndvi` | 30 | -0.623 | 0.388 | -0.00050 | 0.6653 | 0.0002 |
+| Winter Wheat | `volumetric_soil_water_layer_1` vs. `ndvi` | 80 | -0.329 | 0.108 | -0.70775 | 0.5090 | 0.0029 |
+| Summer Maize | `volumetric_soil_water_layer_1` vs. `ndvi` | 30 | 0.615 | 0.378 | 0.92461 | 0.3735 | 0.0003 |
+
 
 Overall, temperature correlated strongly with NDVI ($r = 0.906$) and PET ($r = 0.810$). Water deficit correlated negatively with soil moisture ($r = -0.790$, $R^2 = 0.624$, $p < 0.0001$). Across all months, water deficit had almost zero linear link to NDVI ($r = 0.005$, $p = 0.9569$).
 
