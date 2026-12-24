@@ -130,6 +130,7 @@ Original Mann-Kendall tests found no significant trend for any variable ($p > 0.
 | `volumetric_soil_water_layer_1` | no trend | 0.4834 | 0.00012 | no trend | 0.387 | 0.6985 | 0.00111 |
 | `ndvi` | no trend | 0.1292 | 0.00050 | increasing | 5.448 | 0.0000 | 0.00516 |
 
+
 | variable | temp_c | precip_mm | pet_mm | water_deficit_mm | volumetric_soil_water_layer_1 | ndvi |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | `temp_c` | 1.000 | 0.622 | 0.810 | 0.264 | -0.020 | 0.906 |
@@ -138,7 +139,11 @@ Original Mann-Kendall tests found no significant trend for any variable ($p > 0.
 | `water_deficit_mm` | 0.264 | -0.521 | 0.717 | 1.000 | -0.790 | 0.005 |
 | `volumetric_soil_water_layer_1` | -0.020 | 0.522 | -0.476 | -0.790 | 1.000 | 0.209 |
 | `ndvi` | 0.906 | 0.741 | 0.611 | 0.005 | 0.209 | 1.000 |
+
+
+
 **Table 4C. Spearman Rank Correlation Matrix (2015–2024)**
+
 
 | variable | temp_c | precip_mm | pet_mm | water_deficit_mm | volumetric_soil_water_layer_1 | ndvi |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -149,7 +154,9 @@ Original Mann-Kendall tests found no significant trend for any variable ($p > 0.
 | `volumetric_soil_water_layer_1` | -0.050 | 0.389 | -0.470 | -0.780 | 1.000 | 0.155 |
 | `ndvi` | 0.883 | 0.765 | 0.655 | 0.080 | 0.155 | 1.000 |
 
+
 **Table 5. Overall and Crop-Season OLS Regression Summary**
+
 
 | Scope / Season | Pair (X vs. Y) | n | r | R² | slope | intercept | p |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -187,7 +194,7 @@ Severe aridity ($\text{AI} < 0.15$) appeared mostly in winter, spring, and early
 
 ## 4. Discussion
 
-## 4. Discussion
+
 
 High agreement between ERA5-Land and CHIRPS ($r = 0.952$, bias $= +1.80\text{ mm}$, RMSE $= 21.39\text{ mm}$) supports using reanalysis rainfall for regional drought monitoring in Shijiazhuang (Funk et al., 2015). Still, ERA5-Land's **~11 km** grid smooths local convective storms and western mountain gradients (C3S, 2019; Farr et al., 2007).
 
