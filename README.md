@@ -91,8 +91,14 @@ ERA5-Land rainfall matched CHIRPS closely ($r = 0.952$). Mean bias was **+1.80 m
 | `aridity_index_mean` | 0.192 | 0.508 | +0.316 | +164.58% |
 | `soil_moisture_mean` (m³/m³) | 0.203 | 0.273 | +0.070 | +34.48% |
 | `ndvi_mean` | 0.413 | 0.432 | +0.019 | +4.60% |
+
+
+
 ![Figure 2: Multivariable monthly time series (2015–2024)](fig2_multivariable_timeseries_2015_2024.png)
 *Figure 2. Monthly precipitation, PET, layer-1 soil moisture, and MODIS NDVI from 2015 to 2024, with 2019 and 2021 shaded.*
+
+
+
 
 ![Figure 4: Annual precipitation, water deficit, and anomalies](fig4_annual_water_balance_anomaly.png)
 *Figure 4. Annual precipitation and water deficit totals (a) and anomalies relative to the 2015–2024 mean (b).*
@@ -106,6 +112,7 @@ Crop seasons showed sharp contrasts in moisture supply (Table 3, Figure 3). Wint
 | Winter Wheat | 80 | 1746.55 | 10945.86 | 9199.32 | 7.540 | 0.191 | 0.238 | 0.341 | 84.04 |
 | Summer Maize | 30 | 4052.22 | 5433.77 | 1381.55 | 24.017 | 0.771 | 0.291 | 0.642 | 25.43 |
 | Winter Wheat / Summer Maize | 10 | 510.86 | 2952.63 | 2441.77 | 25.987 | 0.178 | 0.182 | 0.485 | 82.70 |
+
 
 ![Figure 3: Seasonal climatology and crop calendar](fig3_seasonal_climatology_crop_calendar.png)
 *Figure 3. Monthly water balance with crop bands (a) and temperature versus layer-1 soil moisture climatology (b).*
@@ -160,6 +167,7 @@ Overall, temperature correlated strongly with NDVI ($r = 0.906$) and PET ($r = 0
 
 Season-wise regressions flipped direction. For winter wheat ($n = 80$), deficit correlated positively with NDVI ($r = 0.722$, $p < 0.0001$), while soil moisture correlated negatively with NDVI ($r = -0.329$, $p = 0.0029$). For summer maize ($n = 30$), deficit correlated negatively with NDVI ($r = -0.623$, $p = 0.0002$), while soil moisture correlated positively ($r = 0.615$, $p = 0.0003$).
 
+
 ![Figure 5: Pearson correlation matrix and OLS regressions](fig5_correlation_heatmap_regression.png)
 *Figure 5. Pearson correlation heatmap (a) and OLS regressions for key climate, soil moisture, and NDVI pairs (b–e).*
 
@@ -167,8 +175,10 @@ Season-wise regressions flipped direction. For winter wheat ($n = 80$), deficit 
 
 Severe aridity ($\text{AI} < 0.15$) appeared mostly in winter, spring, and early summer (Figure 6). Comparing 2021 against 2019 showed **+413.61 mm** (+92.56%) more rainfall. Water deficit dropped by **659.00 mm** (-39.79%). Soil moisture rose by **0.070 m³/m³** (+34.48%), and mean NDVI rose by **0.019** (+4.60%). Spatial maps confirmed broad deficit relief and widespread greening across the plain (Figure 7).
 
+
 ![Figure 6: Monthly water deficit grid and anomalies](fig6_monthly_drought_deficit_heatmap.png)
 *Figure 6. Monthly water deficit grid (a), climatology anomalies (b), annual sums, and mean aridity index (2015–2024).*
+
 
 ![Figure 7: Spatial contrast of 2019 vs. 2021](fig7_spatial_deficit_ndvi_2019_2021.png)
 *Figure 7. Spatial contrast of annual water deficit (~11 km) and mean NDVI (250 m) between 2019 and 2021.*
