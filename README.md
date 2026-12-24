@@ -22,9 +22,10 @@ This study focuses on Shijiazhuang Prefecture in Hebei Province from 2015 to 202
 
 ### Research Objectives
 
-- ** 1 — Rainfall Validation:** Validate ERA5-Land precipitation against independent CHIRPS rainfall estimates across 120 monthly steps.
-- ** 2 — Water-Balance & Crop Stress Assessment:** Quantify annual and seasonal water deficits, aridity, and soil moisture across winter wheat, summer maize, and transition periods.
-- ** 3 — Trend, Coupling & Extreme-Year Contrast:** Test long-term Mann-Kendall trends, evaluate crop-specific climate–NDVI relationships, and map spatial contrasts between the driest (2019) and wettest (2021) years.
+- Validate ERA5-Land precipitation against CHIRPS across 120 monthly steps.
+- Quantify annual and seasonal water deficits, aridity, and soil moisture across crop stages.
+- Test long-term Mann-Kendall trends and seasonal climate–NDVI relationships.
+- Map spatial contrasts between the driest year (2019) and wettest year (2021).
 
 ---
 
@@ -163,7 +164,7 @@ Over 2015–2024, Shijiazhuang experienced persistent annual water deficits (**1
 
 ---
 
-## References
+
 
 ## References
 
